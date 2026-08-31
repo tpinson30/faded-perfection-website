@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faded Perfection Barbershop LLC | Springfield, MO</title>
+<meta name="description" content="Faded Perfection Barbershop — premium fades, cuts &amp; grooming in Springfield, MO. Walk-ins welcome. Book your chair online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#0a0908;
+    --charcoal:#151312;
+    --charcoal-2:#1e1b19;
+    --line:#2c2723;
+    --red:#c81e2c;
+    --red-dark:#8f1420;
+    --red-glow:rgba(200,30,44,.35);
+    --gold:#d4af37;
+    --gold-soft:#e8cd7a;
+    --white:#f7f4ef;
+    --gray:#a9a29a;
+    --gray-dim:#756e67;
+    --radius:14px;
+    --shadow:0 20px 50px rgba(0,0,0,.45);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--black);
+    color:var(--white);
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  .wordmark{
+    font-family:'Bebas Neue',sans-serif;
+    letter-spacing:.04em;
+  }
+  h1,h2,h3{
+    font-family:'Bebas Neue',sans-serif;
+    letter-spacing:.03em;
+    font-weight:400;
+    line-height:1.05;
+  }
+  .container{
+    max-width:1140px;
+    margin:0 auto;
+    padding:0 20px;
+  }
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-size:12.5px;
+    font-weight:700;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--gold-soft);
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px;height:2px;
+    background:var(--gold);
+    display:inline-block;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    padding:14px 26px;
+    border-radius:999px;
+    font-weight:700;
+    font-size:15px;
+    letter-spacing:.01em;
+    border:1.5px solid transparent;
+    cursor:pointer;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease, border-color .15s ease;
+    white-space:nowrap;
+  }
+  .btn:active{transform:scale(.97);}
+  .btn-primary{
+    background:linear-gradient(135deg,var(--red) 0%,var(--red-dark) 100%);
+    color:#fff;
+    box-shadow:0 10px 24px var(--red-glow);
+  }
+  .btn-primary:hover{box-shadow:0 14px 32px var(--red-glow);transform:translateY(-1px);}
+  .btn-outline{
+    background:transparent;
+    border-color:rgba(247,244,239,.25);
+    color:var(--white);
+  }
+  .btn-outline:hover{border-color:var(--gold);color:var(--gold-soft);}
+  .btn-gold{
+    background:linear-gradient(135deg,var(--gold-soft),var(--gold));
+    color:#1a1408;
+  }
+  .btn-block{width:100%;}
+  .btn-sm{padding:10px 18px;font-size:13.5px;}
+
+  /* ---------- HEADER ---------- */
+  header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(10,9,8,.86);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px 20px;
+    max-width:1140px;margin:0 auto;
+  }
+  .brand{display:flex;align-items:center;gap:10px;}
+  .brand-badge{
+    width:38px;height:38px;border-radius:50%;
+    border:2px solid var(--gold);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Bebas Neue',sans-serif;
+    font-size:15px;color:var(--gold-soft);
+    flex-shrink:0;
+  }
+  .brand-name{font-size:20px;line-height:1;}
+  .brand-name span{display:block;font-family:'Inter',sans-serif;font-size:9px;letter-spacing:.22em;color:var(--gray);font-weight:600;margin-top:2px;}
+  .nav-links{display:none;gap:28px;font-size:14px;font-weight:600;color:var(--gray);}
+  .nav-links a:hover{color:var(--white);}
+  .nav-actions{display:flex;align-items:center;gap:10px;}
+  .nav-call{
+    display:none;
+    width:40px;height:40px;border-radius:50%;
+    border:1.5px solid rgba(247,244,239,.2);
+    align-items:center;justify-content:center;
+  }
+  @media(min-width:860px){
+    .nav-links{display:flex;}
+    .nav-call{display:flex;}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    padding:64px 0 56px;
+    background:
+      radial-gradient(circle at 15% 15%, rgba(200,30,44,.20), transparent 45%),
+      radial-gradient(circle at 85% 30%, rgba(212,175,55,.10), transparent 40%),
+      var(--black);
+    overflow:hidden;
+  }
+  .hero::before{
+    content:"";
+    position:absolute;inset:0;
+    background-image:
+      repeating-linear-gradient(0deg, rgba(247,244,239,.045) 0 1px, transparent 1px 42px),
+      repeating-linear-gradient(90deg, rgba(247,244,239,.045) 0 1px, transparent 1px 84px);
+    mask-image:linear-gradient(180deg, rgba(0,0,0,.9), transparent 75%);
+    opacity:.5;
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:1;}
+  .hero h1{
+    font-size:clamp(46px,11vw,84px);
+    margin:16px 0 14px;
+    color:var(--white);
+  }
+  .hero h1 em{
+    font-style:normal;
+    color:transparent;
+    -webkit-text-stroke:1.5px var(--gold);
+    background:linear-gradient(135deg,var(--red),var(--red-dark));
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+  }
+  .hero p.lead{
+    font-size:17px;
+    color:var(--gray);
+    max-width:480px;
+    margin-bottom:28px;
+  }
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px;}
+  .hero-stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:14px;
+    max-width:520px;
+    border-top:1px solid var(--line);
+    padding-top:22px;
+  }
+  .stat b{
+    display:block;
+    font-family:'Bebas Neue',sans-serif;
+    font-size:30px;
+    color:var(--gold-soft);
+    line-height:1;
+  }
+  .stat span{font-size:11.5px;color:var(--gray-dim);text-transform:uppercase;letter-spacing:.08em;}
+
+  .hero-card{
+    position:relative;z-index:1;
+    margin-top:40px;
+    background:linear-gradient(160deg,var(--charcoal-2),var(--charcoal));
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:22px;
+    box-shadow:var(--shadow);
+  }
+  .hero-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;}
+  .hero-card-top .pill{
+    font-size:11.5px;font-weight:700;letter-spacing:.06em;
+    color:#8ee0a3;background:rgba(56,161,105,.15);
+    border:1px solid rgba(56,161,105,.35);
+    padding:5px 12px;border-radius:999px;
+  }
+  .hero-row{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);}
+  .hero-row:last-child{border-bottom:none;}
+  .hero-row svg{flex-shrink:0;margin-top:2px;color:var(--gold);}
+  .hero-row div b{display:block;font-size:14.5px;font-weight:700;}
+  .hero-row div span{font-size:13px;color:var(--gray);}
+
+  /* ---------- SECTION SHARED ---------- */
+  section{padding:72px 0;scroll-margin-top:84px;}
+  .section-head{max-width:600px;margin-bottom:44px;}
+  .section-head h2{font-size:clamp(34px,6vw,50px);margin-top:14px;color:var(--white);}
+  .section-head p{color:var(--gray);font-size:15.5px;margin-top:10px;}
+  .band{background:var(--charcoal);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+  /* ---------- ABOUT STRIP ---------- */
+  .about-strip{
+    display:grid;gap:26px;
+  }
+  @media(min-width:760px){.about-strip{grid-template-columns:1.1fr .9fr;align-items:center;}}
+  .about-strip blockquote{
+    font-family:'Bebas Neue',sans-serif;
+    font-size:clamp(24px,4vw,32px);
+    color:var(--white);
+    line-height:1.25;
+    letter-spacing:.01em;
+  }
+  .about-strip blockquote span{color:var(--gold-soft);}
+  .about-strip p{color:var(--gray);margin-top:16px;font-size:15px;}
+  .about-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;}
+  .about-tags span{
+    font-size:12.5px;font-weight:700;letter-spacing:.03em;
+    border:1px solid var(--line);color:var(--gray);
+    padding:7px 14px;border-radius:999px;
+  }
+  .about-media{
+    aspect-ratio:4/3;border-radius:var(--radius);
+    background:
+      radial-gradient(circle at 30% 20%, rgba(200,30,44,.5), transparent 55%),
+      radial-gradient(circle at 75% 75%, rgba(212,175,55,.35), transparent 50%),
+      linear-gradient(160deg,#231f1c,#0d0c0b);
+    border:1px solid var(--line);
+    position:relative;
+    overflow:hidden;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .about-media .fp-mark{
+    font-family:'Bebas Neue',sans-serif;
+    font-size:120px;
+    color:transparent;
+    -webkit-text-stroke:2px rgba(247,244,239,.5);
+    letter-spacing:.02em;
+  }
+  .about-media::after{
+    content:"EST. SPRINGFIELD, MO";
+    position:absolute;bottom:18px;left:0;right:0;text-align:center;
+    font-size:11px;letter-spacing:.25em;color:var(--gray-dim);font-weight:700;
+  }
+
+  /* ---------- SERVICES ---------- */
+  .svc-grid{display:grid;gap:16px;grid-template-columns:1fr;}
+  @media(min-width:640px){.svc-grid{grid-template-columns:1fr 1fr;}}
+  @media(min-width:980px){.svc-grid{grid-template-columns:1fr 1fr 1fr;}}
+  .svc-card{
+    background:var(--charcoal-2);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:22px;
+    transition:border-color .15s ease, transform .15s ease;
+    position:relative;
+  }
+  .svc-card:hover{border-color:var(--red);transform:translateY(-3px);}
+  .svc-card .svc-icon{
+    width:44px;height:44px;border-radius:10px;
+    background:rgba(200,30,44,.14);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--red);margin-bottom:16px;
+  }
+  .svc-card h3{font-family:'Inter',sans-serif;font-size:17px;font-weight:800;color:var(--white);}
+  .svc-card .svc-price{font-family:'Bebas Neue',sans-serif;font-size:22px;color:var(--gold-soft);white-space:nowrap;}
+  .svc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:8px;}
+  .svc-card p{font-size:13.5px;color:var(--gray);margin-bottom:14px;min-height:38px;}
+  .svc-meta{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--gray-dim);margin-bottom:16px;}
+  .svc-select{
+    width:100%;padding:11px;border-radius:999px;
+    border:1.5px solid var(--line);background:transparent;color:var(--white);
+    font-weight:700;font-size:13.5px;cursor:pointer;
+    transition:all .15s ease;
+  }
+  .svc-select:hover{border-color:var(--gold);}
+  .svc-card.selected{border-color:var(--red);box-shadow:0 0 0 1px var(--red), 0 12px 28px var(--red-glow);}
+  .svc-card.selected .svc-select{background:linear-gradient(135deg,var(--red),var(--red-dark));border-color:transparent;color:#fff;}
+  .price-note{font-size:12.5px;color:var(--gray-dim);margin-top:22px;}
+
+  /* ---------- REVIEWS ---------- */
+  .rev-strip{
+    display:flex;gap:16px;overflow-x:auto;
+    padding-bottom:10px;margin:0 -20px;padding-left:20px;padding-right:20px;
+    scroll-snap-type:x proximity;
+  }
+  .rev-strip::-webkit-scrollbar{height:6px;}
+  .rev-strip::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px;}
+  .rev-card{
+    scroll-snap-align:start;
+    flex:0 0 300px;
+    background:var(--charcoal-2);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:22px;
+  }
+  .stars{display:flex;gap:3px;color:var(--gold);margin-bottom:14px;}
+  .rev-card p{font-size:14.5px;color:#e4e0d9;margin-bottom:18px;min-height:96px;}
+  .rev-person{display:flex;align-items:center;gap:10px;}
+  .rev-avatar{
+    width:38px;height:38px;border-radius:50%;
+    background:linear-gradient(135deg,var(--red),var(--gold));
+    display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:14px;color:#1a1408;
+    flex-shrink:0;
+  }
+  .rev-person b{display:block;font-size:13.5px;}
+  .rev-person span{font-size:12px;color:var(--gray-dim);}
+  .rev-summary{
+    display:flex;align-items:center;gap:16px;margin-bottom:30px;flex-wrap:wrap;
+  }
+  .rev-summary .big{font-family:'Bebas Neue',sans-serif;font-size:52px;color:var(--gold-soft);line-height:1;}
+  .rev-summary .stars{margin:0;}
+
+  /* ---------- BOOKING ---------- */
+  .book-wrap{
+    background:linear-gradient(160deg,var(--charcoal-2),var(--charcoal));
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:24px;
+    box-shadow:var(--shadow);
+    max-width:640px;margin:0 auto;
+    scroll-margin-top:84px;
+  }
+  @media(min-width:600px){.book-wrap{padding:36px;}}
+  .steps{display:flex;align-items:center;gap:6px;margin-bottom:28px;}
+  .step-dot{
+    flex:1;height:4px;border-radius:4px;background:var(--line);
+    transition:background .25s ease;
+  }
+  .step-dot.active{background:linear-gradient(90deg,var(--red),var(--gold));}
+  .step-label{
+    display:flex;justify-content:space-between;font-size:11px;
+    text-transform:uppercase;letter-spacing:.08em;color:var(--gray-dim);
+    margin-bottom:10px;font-weight:700;
+  }
+  .step-label span.on{color:var(--gold-soft);}
+  .book-step{display:none;}
+  .book-step.active{display:block;animation:fadein .3s ease;}
+  @keyframes fadein{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}
+  .book-step h3{font-family:'Inter',sans-serif;font-weight:800;font-size:19px;margin-bottom:4px;}
+  .book-step .sub{color:var(--gray);font-size:13.5px;margin-bottom:22px;}
+
+  .opt-list{display:flex;flex-direction:column;gap:10px;}
+  .opt-row{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;
+    cursor:pointer;transition:all .15s ease;
+  }
+  .opt-row:hover{border-color:var(--gold);}
+  .opt-row.picked{border-color:var(--red);background:rgba(200,30,44,.08);}
+  .opt-row .opt-name{font-weight:700;font-size:14.5px;}
+  .opt-row .opt-sub{font-size:12px;color:var(--gray-dim);}
+  .opt-row .opt-price{font-family:'Bebas Neue',sans-serif;color:var(--gold-soft);font-size:19px;}
+
+  .day-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:22px;}
+  @media(min-width:480px){.day-grid{grid-template-columns:repeat(5,1fr);}}
+  .day-chip{
+    border:1.5px solid var(--line);border-radius:10px;
+    padding:10px 4px;text-align:center;cursor:pointer;
+    transition:all .15s ease;
+  }
+  .day-chip .dow{display:block;font-size:10.5px;color:var(--gray-dim);text-transform:uppercase;letter-spacing:.06em;font-weight:700;}
+  .day-chip .dn{display:block;font-family:'Bebas Neue',sans-serif;font-size:22px;margin-top:2px;}
+  .day-chip .mo{display:block;font-size:10px;color:var(--gray-dim);}
+  .day-chip:hover{border-color:var(--gold);}
+  .day-chip.picked{border-color:var(--red);background:linear-gradient(135deg,var(--red),var(--red-dark));}
+  .day-chip.picked .dow,.day-chip.picked .mo{color:rgba(255,255,255,.75);}
+  .day-chip.disabled{opacity:.3;pointer-events:none;}
+
+  .time-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:8px;}
+  @media(min-width:480px){.time-grid{grid-template-columns:repeat(4,1fr);}}
+  .time-chip{
+    border:1.5px solid var(--line);border-radius:10px;
+    padding:11px 4px;text-align:center;cursor:pointer;font-size:13.5px;font-weight:700;
+    transition:all .15s ease;
+  }
+  .time-chip:hover{border-color:var(--gold);}
+  .time-chip.picked{border-color:transparent;background:linear-gradient(135deg,var(--red),var(--red-dark));}
+
+  .field{margin-bottom:16px;}
+  .field label{display:block;font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--gray);margin-bottom:7px;}
+  .field input, .field textarea{
+    width:100%;padding:13px 14px;border-radius:10px;
+    border:1.5px solid var(--line);background:var(--black);color:var(--white);
+    font-size:14.5px;font-family:'Inter',sans-serif;
+  }
+  .field input:focus, .field textarea:focus{outline:none;border-color:var(--gold);}
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  @media(max-width:420px){.field-row{grid-template-columns:1fr;}}
+
+  .book-nav{display:flex;gap:10px;margin-top:26px;}
+  .book-nav .btn{flex:1;}
+
+  .summary-card{
+    background:var(--black);border:1px solid var(--line);border-radius:12px;
+    padding:18px;margin-bottom:20px;
+  }
+  .summary-row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14px;}
+  .summary-row:last-child{border-bottom:none;}
+  .summary-row span:first-child{color:var(--gray-dim);}
+  .summary-row span:last-child{font-weight:700;text-align:right;}
+
+  .confirm-done{text-align:center;padding:6px 0 0;}
+  .confirm-done .check{
+    width:64px;height:64px;border-radius:50%;
+    background:linear-gradient(135deg,var(--gold-soft),var(--gold));
+    display:flex;align-items:center;justify-content:center;
+    margin:0 auto 18px;color:#1a1408;
+  }
+  .confirm-done h3{font-size:22px;margin-bottom:8px;}
+  .confirm-done p{color:var(--gray);font-size:14px;margin-bottom:24px;}
+  .confirm-actions{display:flex;flex-direction:column;gap:10px;}
+
+  .err-msg{color:#ff8b8b;font-size:12.5px;margin-top:-8px;margin-bottom:14px;display:none;}
+
+  /* ---------- CONTACT ---------- */
+  .contact-grid{display:grid;gap:20px;grid-template-columns:1fr;}
+  @media(min-width:760px){.contact-grid{grid-template-columns:1fr 1fr;}}
+  .contact-card{
+    background:var(--charcoal-2);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px;
+  }
+  .contact-line{display:flex;align-items:flex-start;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);}
+  .contact-line:last-child{border-bottom:none;}
+  .contact-line svg{color:var(--gold);flex-shrink:0;margin-top:3px;}
+  .contact-line b{display:block;font-size:14.5px;}
+  .contact-line span{font-size:13px;color:var(--gray);}
+  .hours-table{width:100%;font-size:14px;}
+  .hours-table tr{border-bottom:1px solid var(--line);}
+  .hours-table tr:last-child{border-bottom:none;}
+  .hours-table td{padding:11px 0;}
+  .hours-table td:last-child{text-align:right;font-weight:700;color:var(--gray);}
+  .hours-table tr.today td{color:var(--gold-soft);font-weight:700;}
+  .map-block{
+    border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;
+    aspect-ratio:16/11;position:relative;
+    background:
+      repeating-linear-gradient(0deg, rgba(247,244,239,.06) 0 1px, transparent 1px 30px),
+      repeating-linear-gradient(90deg, rgba(247,244,239,.06) 0 1px, transparent 1px 30px),
+      linear-gradient(160deg,#1c1917,#0c0b0a);
+    display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;
+    text-align:center;padding:20px;
+  }
+  .map-pin{
+    width:52px;height:52px;border-radius:50% 50% 50% 0;
+    background:linear-gradient(135deg,var(--red),var(--red-dark));
+    transform:rotate(-45deg);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 10px 24px var(--red-glow);
+  }
+  .map-pin svg{transform:rotate(45deg);}
+  .map-block b{font-size:15px;}
+  .map-block span{font-size:13px;color:var(--gray);max-width:240px;}
+
+  .social-row{display:flex;gap:10px;margin-top:20px;}
+  .social-btn{
+    width:44px;height:44px;border-radius:50%;
+    border:1.5px solid var(--line);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--white);transition:all .15s ease;
+  }
+  .social-btn:hover{border-color:var(--gold);color:var(--gold-soft);}
+
+  /* ---------- FOOTER ---------- */
+  footer{padding:36px 0;border-top:1px solid var(--line);}
+  .foot-row{display:flex;flex-direction:column;gap:16px;align-items:center;text-align:center;}
+  @media(min-width:640px){.foot-row{flex-direction:row;justify-content:space-between;text-align:left;}}
+  .foot-brand{display:flex;align-items:center;gap:10px;}
+  footer p{font-size:12.5px;color:var(--gray-dim);}
+
+  /* ---------- STICKY MOBILE CTA ---------- */
+  .mobile-cta{
+    position:fixed;left:14px;right:14px;bottom:14px;z-index:90;
+    display:flex;gap:10px;
+  }
+  .mobile-cta .btn{flex:1;padding:15px;font-size:14.5px;box-shadow:0 12px 30px rgba(0,0,0,.5);}
+  @media(min-width:860px){.mobile-cta{display:none;}}
+  body{padding-bottom:86px;}
+  @media(min-width:860px){body{padding-bottom:0;}}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="#top" class="brand">
+      <span class="brand-badge">FP</span>
+      <span class="brand-name">FADED PERFECTION<span>BARBERSHOP &middot; SPRINGFIELD MO</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#book">Book Now</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="tel:+14177715135" class="nav-call" aria-label="Call the shop">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.79.65 2.65a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.43-1.27a2 2 0 0 1 2.11-.45c.86.31 1.75.53 2.65.65A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+      <a href="#book" class="btn btn-primary btn-sm">Book Now</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <span class="eyebrow">Springfield, Missouri &middot; Walk-Ins Welcome</span>
+    <h1>PRECISION CUTS.<br><em>ELEVATED</em> EXPERIENCE.</h1>
+    <p class="lead">Faded Perfection Barbershop is committed to more than exceptional haircuts &mdash; it's a refined barbershop experience, every visit, every detail.</p>
+    <div class="hero-ctas">
+      <a href="#book" class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        Book Your Chair
+      </a>
+      <a href="tel:+14177715135" class="btn btn-outline">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.79.65 2.65a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.43-1.27a2 2 0 0 1 2.11-.45c.86.31 1.75.53 2.65.65A2 2 0 0 1 22 16.92z"/></svg>
+        (417) 771-5135
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b>5.0★</b><span>100% Recommend</span></div>
+      <div class="stat"><b>600+</b><span>Loyal Followers</span></div>
+      <div class="stat"><b>Tue&ndash;Sat</b><span>10am &ndash; 6pm</span></div>
+    </div>
+
+    <div class="hero-card">
+      <div class="hero-card-top">
+        <strong class="wordmark" style="font-size:15px;letter-spacing:.05em;">TODAY AT THE SHOP</strong>
+        <span class="pill" id="openPill">Open Tue&ndash;Sat</span>
+      </div>
+      <div class="hero-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <div><b>10:00 AM &ndash; 6:00 PM</b><span>Sun &amp; Mon by appointment only</span></div>
+      </div>
+      <div class="hero-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div><b>1925 E Bennett St, Unit J</b><span>Springfield, MO 65804</span></div>
+      </div>
+      <div class="hero-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <div><b>100% recommend &middot; 5 reviews</b><span>Real cuts, real regulars</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="container about-strip reveal">
+    <div>
+      <span class="eyebrow">The Shop</span>
+      <blockquote>&ldquo;We're committed to providing not only exceptional haircuts, but an <span>elevated barbershop experience</span>.&rdquo;</blockquote>
+      <p>Every visit is about the details &mdash; a clean, refined space, barbers who actually listen to what you want, and a finish that holds up all week. Whether you're a weekly regular or walking in for the first time, expect the same attention every single time.</p>
+      <div class="about-tags">
+        <span>Skin Fades</span>
+        <span>Beard Sculpting</span>
+        <span>Hot Towel Finish</span>
+        <span>Kids Cuts</span>
+        <span>Walk-Ins Welcome</span>
+      </div>
+    </div>
+    <div class="about-media"><span class="fp-mark">FP</span></div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Menu</span>
+      <h2>Services &amp; Pricing</h2>
+      <p>Pick a service below to jump straight into booking &mdash; or browse first, book when you're ready.</p>
+    </div>
+    <div class="svc-grid" id="svcGrid"></div>
+    <p class="price-note">Prices shown are starting rates and may vary by barber, hair length or add-ons &mdash; your barber will confirm final pricing in-chair.</p>
+  </div>
+</section>
+
+<section class="band" id="reviews">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Word On The Street</span>
+      <h2>What Clients Say</h2>
+    </div>
+    <div class="rev-summary reveal">
+      <span class="big">5.0</span>
+      <div>
+        <div class="stars">★★★★★</div>
+        <span style="font-size:13.5px;color:var(--gray);">100% recommend &middot; based on 5 Facebook reviews</span>
+      </div>
+    </div>
+    <div class="rev-strip reveal" id="revStrip"></div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="container">
+    <div class="section-head reveal" style="margin-left:auto;margin-right:auto;text-align:center;">
+      <span class="eyebrow" style="justify-content:center;">No Login Needed</span>
+      <h2>Book Your Chair</h2>
+      <p style="margin-left:auto;margin-right:auto;">Pick a service, date and time &mdash; takes less than a minute.</p>
+    </div>
+
+    <div class="book-wrap reveal">
+      <div class="step-label">
+        <span id="lblService" class="on">Service</span>
+        <span id="lblDate">Date</span>
+        <span id="lblTime">Time</span>
+        <span id="lblInfo">Your Info</span>
+      </div>
+      <div class="steps">
+        <div class="step-dot active" data-dot="1"></div>
+        <div class="step-dot" data-dot="2"></div>
+        <div class="step-dot" data-dot="3"></div>
+        <div class="step-dot" data-dot="4"></div>
+      </div>
+
+      <!-- STEP 1: SERVICE -->
+      <div class="book-step active" data-step="1">
+        <h3>Choose a service</h3>
+        <p class="sub">Select what you're coming in for.</p>
+        <div class="opt-list" id="svcOptList"></div>
+        <div class="err-msg" id="err1">Please select a service to continue.</div>
+        <div class="book-nav">
+          <button class="btn btn-primary btn-block" onclick="goStep(2)">Continue</button>
+        </div>
+      </div>
+
+      <!-- STEP 2: DATE -->
+      <div class="book-step" data-step="2">
+        <h3>Pick a date</h3>
+        <p class="sub">Tuesday&ndash;Saturday, walk-ins &amp; bookings both welcome.</p>
+        <div class="day-grid" id="dayGrid"></div>
+        <div class="err-msg" id="err2">Please choose a date to continue.</div>
+        <div class="book-nav">
+          <button class="btn btn-outline" onclick="goStep(1)">Back</button>
+          <button class="btn btn-primary btn-block" onclick="goStep(3)">Continue</button>
+        </div>
+      </div>
+
+      <!-- STEP 3: TIME -->
+      <div class="book-step" data-step="3">
+        <h3>Pick a time</h3>
+        <p class="sub" id="timeSub">Available slots for your selected day.</p>
+        <div class="time-grid" id="timeGrid"></div>
+        <div class="err-msg" id="err3">Please choose a time to continue.</div>
+        <div class="book-nav">
+          <button class="btn btn-outline" onclick="goStep(2)">Back</button>
+          <button class="btn btn-primary btn-block" onclick="goStep(4)">Continue</button>
+        </div>
+      </div>
+
+      <!-- STEP 4: INFO + CONFIRM -->
+      <div class="book-step" data-step="4">
+        <h3>Your info</h3>
+        <p class="sub">We'll use this to confirm your appointment.</p>
+        <div class="field-row">
+          <div class="field">
+            <label for="fName">Full name</label>
+            <input type="text" id="fName" placeholder="Jordan Smith">
+          </div>
+          <div class="field">
+            <label for="fPhone">Phone number</label>
+            <input type="tel" id="fPhone" placeholder="(417) 555-0123">
+          </div>
+        </div>
+        <div class="field">
+          <label for="fNote">Notes for your barber <span style="text-transform:none;font-weight:400;color:var(--gray-dim);">(optional)</span></label>
+          <textarea id="fNote" rows="2" placeholder="e.g. requesting Christian, taper on the sides..."></textarea>
+        </div>
+        <div class="err-msg" id="err4">Please enter your name and phone number.</div>
+
+        <div class="summary-card">
+          <div class="summary-row"><span>Service</span><span id="sumService">&mdash;</span></div>
+          <div class="summary-row"><span>Date</span><span id="sumDate">&mdash;</span></div>
+          <div class="summary-row"><span>Time</span><span id="sumTime">&mdash;</span></div>
+          <div class="summary-row"><span>Price</span><span id="sumPrice">&mdash;</span></div>
+        </div>
+
+        <div class="book-nav">
+          <button class="btn btn-outline" onclick="goStep(3)">Back</button>
+          <button class="btn btn-primary btn-block" onclick="submitBooking()">Confirm Booking</button>
+        </div>
+      </div>
+
+      <!-- STEP 5: DONE -->
+      <div class="book-step" data-step="5">
+        <div class="confirm-done">
+          <div class="check">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3>Request received, <span id="doneName">friend</span>!</h3>
+          <p>Tap below to text or call the shop and lock in your appointment &mdash; it takes 10 seconds and confirms your spot on the books.</p>
+          <div class="summary-card" style="text-align:left;">
+            <div class="summary-row"><span>Service</span><span id="doneService">&mdash;</span></div>
+            <div class="summary-row"><span>When</span><span id="doneWhen">&mdash;</span></div>
+            <div class="summary-row"><span>Price</span><span id="donePrice">&mdash;</span></div>
+          </div>
+          <div class="confirm-actions">
+            <a class="btn btn-gold btn-block" id="doneTextBtn" href="#">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              Text Shop to Confirm
+            </a>
+            <a class="btn btn-outline btn-block" id="doneCallBtn" href="tel:+14177715135">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.79.65 2.65a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.43-1.27a2 2 0 0 1 2.11-.45c.86.31 1.75.53 2.65.65A2 2 0 0 1 22 16.92z"/></svg>
+              Call (417) 771-5135
+            </a>
+            <button class="btn btn-outline btn-block" onclick="resetBooking()">Book Another</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Find Us</span>
+      <h2>Visit The Shop</h2>
+    </div>
+    <div class="contact-grid reveal">
+      <div class="contact-card">
+        <div class="contact-line">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div><b>1925 E Bennett St, Unit J</b><span>Springfield, MO 65804</span></div>
+        </div>
+        <div class="contact-line">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.79.65 2.65a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.43-1.27a2 2 0 0 1 2.11-.45c.86.31 1.75.53 2.65.65A2 2 0 0 1 22 16.92z"/></svg>
+          <div><b>(417) 771-5135</b><span>Call or text for questions</span></div>
+        </div>
+        <div class="contact-line">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M2 7l10 6 10-6"/></svg>
+          <div><b>@fadedperfectionofficial</b><span>Follow for fresh cuts &amp; shop updates</span></div>
+        </div>
+        <table class="hours-table" style="margin-top:8px;">
+          <tr><td>Tuesday &ndash; Saturday</td><td>10:00 AM &ndash; 6:00 PM</td></tr>
+          <tr><td>Sunday &amp; Monday</td><td>By appointment</td></tr>
+        </table>
+        <div class="social-row">
+          <a class="social-btn" href="tel:+14177715135" aria-label="Call">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.79.65 2.65a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.43-1.27a2 2 0 0 1 2.11-.45c.86.31 1.75.53 2.65.65A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+          <a class="social-btn" href="https://www.instagram.com/fadedperfectionofficial/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+          </a>
+          <a class="social-btn" href="https://web.facebook.com/profile.php?id=100092295248428" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+      <a class="map-block" href="https://www.google.com/maps/search/?api=1&query=1925+E+Bennett+St+Unit+J+Springfield+MO+65804" target="_blank" rel="noopener">
+        <div class="map-pin"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/></svg></div>
+        <b>1925 E Bennett St, Unit J</b>
+        <span>Springfield, MO 65804 &middot; Tap for directions</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container foot-row">
+    <div class="foot-brand">
+      <span class="brand-badge">FP</span>
+      <div>
+        <div class="wordmark" style="font-size:16px;">FADED PERFECTION BARBERSHOP</div>
+        <p>1925 E Bennett St, Unit J &middot; Springfield, MO 65804</p>
+      </div>
+    </div>
+    <p>&copy; <span id="yr"></span> Faded Perfection Barbershop LLC. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a href="tel:+14177715135" class="btn btn-outline" style="flex:0 0 auto;padding:15px 18px;">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.79.65 2.65a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.43-1.27a2 2 0 0 1 2.11-.45c.86.31 1.75.53 2.65.65A2 2 0 0 1 22 16.92z"/></svg>
+  </a>
+  <a href="#book" class="btn btn-primary">Book Now</a>
+</div>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // ---------------- SERVICES DATA ----------------
+  var SERVICES = [
+    {id:'cut',      name:'Signature Haircut',     price:30, duration:'30 min', desc:'Precision cut, tailored to you, finished sharp.'},
+    {id:'fade',     name:'Skin Fade',              price:35, duration:'40 min', desc:'Bald or skin fade with crisp, clean blending.'},
+    {id:'combo',    name:'Cut + Beard Combo',       price:45, duration:'50 min', desc:'Full haircut paired with a sculpted beard trim.'},
+    {id:'beard',    name:'Beard Trim &amp; Line-Up', price:20, duration:'20 min', desc:'Shape-up, line-up and hot towel finish.'},
+    {id:'kids',     name:"Kid's Cut",               price:25, duration:'25 min', desc:'Patient, easy-going cuts for younger clients.'},
+    {id:'shave',    name:'Hot Towel Shave',         price:30, duration:'30 min', desc:'Classic straight-razor shave with hot towel prep.'}
+  ];
+
+  var ICONS = {
+    cut:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>',
+    fade:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 0-7 7c0 3 2 5 2 8a2 2 0 0 0 4 0 2 2 0 0 1 2-2 2 2 0 0 1 2 2 2 2 0 0 0 4 0c0-3 2-5 2-8a7 7 0 0 0-7-7z"/></svg>',
+    combo:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>',
+    beard:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 0-7 7c0 3 2 5 2 8a2 2 0 0 0 4 0 2 2 0 0 1 2-2 2 2 0 0 1 2 2 2 2 0 0 0 4 0c0-3 2-5 2-8a7 7 0 0 0-7-7z"/></svg>',
+    kids:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>',
+    shave:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16M20 4L4 20"/></svg>'
+  };
+
+  var svcGrid = document.getElementById('svcGrid');
+  var svcOptList = document.getElementById('svcOptList');
+  SERVICES.forEach(function(s){
+    var card = document.createElement('div');
+    card.className = 'svc-card';
+    card.id = 'card-'+s.id;
+    card.innerHTML =
+      '<div class="svc-icon">'+ICONS[s.id]+'</div>'+
+      '<div class="svc-top"><h3>'+s.name+'</h3><span class="svc-price">$'+s.price+'</span></div>'+
+      '<p>'+s.desc+'</p>'+
+      '<div class="svc-meta"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> '+s.duration+'</div>'+
+      '<button class="svc-select" onclick="pickService(\''+s.id+'\')">Select &amp; Book</button>';
+    svcGrid.appendChild(card);
+
+    var row = document.createElement('div');
+    row.className = 'opt-row';
+    row.id = 'opt-'+s.id;
+    row.onclick = function(){ pickService(s.id, true); };
+    row.innerHTML =
+      '<div><div class="opt-name">'+s.name+'</div><div class="opt-sub">'+s.duration+'</div></div>'+
+      '<div class="opt-price">$'+s.price+'</div>';
+    svcOptList.appendChild(row);
+  });
+
+  // ---------------- REVIEWS DATA (from Facebook recommendations) ----------------
+  var REVIEWS = [
+    {name:'Jade Clark', text:'My son has been going here a little over a year, he hated getting his haircut until we started coming to this barber shop — now he loves to go! All the guys are amazing at what they do, great prices and great people.'},
+    {name:'Meghan Marie', text:'Drove 2 hours today for my preteen. 10/10 excellent service, & great vibes! Thank you!'},
+    {name:'Donna Gray', text:"Christian's work is awesome. I've seen him work with guys — he is very patient and kind. He listens to his customers and they get what they want. He's awesome!"},
+    {name:'Randall Sterner', text:'Very professional atmosphere! Great service! Several excellent barbers to choose from.'},
+    {name:'Sean LaValley', text:'Awesome group of people! Would highly recommend for any of your barber needs.'}
+  ];
+  var revStrip = document.getElementById('revStrip');
+  REVIEWS.forEach(function(r){
+    var card = document.createElement('div');
+    card.className = 'rev-card';
+    var initials = r.name.split(' ').map(function(w){return w[0];}).join('').slice(0,2);
+    card.innerHTML =
+      '<div class="stars">★★★★★</div>'+
+      '<p>&ldquo;'+r.text+'&rdquo;</p>'+
+      '<div class="rev-person"><div class="rev-avatar">'+initials+'</div><div><b>'+r.name+'</b><span>Facebook Review</span></div></div>';
+    revStrip.appendChild(card);
+  });
+
+  var state = { service:null, dateObj:null, dateLabel:null, time:null };
+
+  function pickService(id, fromStep){
+    state.service = SERVICES.find(function(s){ return s.id===id; });
+    document.querySelectorAll('.svc-card').forEach(function(c){ c.classList.remove('selected'); });
+    var card = document.getElementById('card-'+id);
+    if(card) card.classList.add('selected');
+    document.querySelectorAll('.opt-row').forEach(function(r){ r.classList.remove('picked'); });
+    var opt = document.getElementById('opt-'+id);
+    if(opt) opt.classList.add('picked');
+    document.getElementById('err1').style.display='none';
+    if(!fromStep){
+      goStep(2);
+    }
+  }
+
+  // ---------------- DATES (Tue-Sat, next 10 shop days) ----------------
+  var dayGrid = document.getElementById('dayGrid');
+  var DOW = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
+  var MON = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+  var availableDates = [];
+  (function buildDates(){
+    var d = new Date();
+    var count = 0;
+    while(availableDates.length < 10 && count < 30){
+      var day = d.getDay(); // 0 Sun ... 6 Sat
+      if(day>=2 && day<=6){ availableDates.push(new Date(d)); }
+      d.setDate(d.getDate()+1);
+      count++;
+    }
+  })();
+  availableDates.forEach(function(d, i){
+    var chip = document.createElement('div');
+    chip.className = 'day-chip';
+    chip.id = 'day-'+i;
+    chip.innerHTML = '<span class="dow">'+DOW[d.getDay()]+'</span><span class="dn">'+d.getDate()+'</span><span class="mo">'+MON[d.getMonth()]+'</span>';
+    chip.onclick = function(){ pickDate(i); };
+    dayGrid.appendChild(chip);
+  });
+
+  function pickDate(i){
+    state.dateObj = availableDates[i];
+    state.dateLabel = DOW[state.dateObj.getDay()]+', '+MON[state.dateObj.getMonth()]+' '+state.dateObj.getDate();
+    document.querySelectorAll('.day-chip').forEach(function(c){ c.classList.remove('picked'); });
+    document.getElementById('day-'+i).classList.add('picked');
+    document.getElementById('err2').style.display='none';
+    document.getElementById('timeSub').textContent = 'Available slots for '+state.dateLabel+'.';
+    state.time = null;
+    buildTimes();
+  }
+
+  // ---------------- TIMES ----------------
+  var timeGrid = document.getElementById('timeGrid');
+  var ALL_TIMES = ['10:00 AM','10:30 AM','11:00 AM','11:30 AM','12:00 PM','12:30 PM','1:00 PM','1:30 PM','2:00 PM','2:30 PM','3:00 PM','3:30 PM','4:00 PM','4:30 PM','5:00 PM','5:30 PM'];
+  function buildTimes(){
+    timeGrid.innerHTML = '';
+    ALL_TIMES.forEach(function(t, idx){
+      var chip = document.createElement('div');
+      chip.className = 'time-chip';
+      chip.textContent = t;
+      chip.onclick = function(){
+        document.querySelectorAll('.time-chip').forEach(function(c){ c.classList.remove('picked'); });
+        chip.classList.add('picked');
+        state.time = t;
+        document.getElementById('err3').style.display='none';
+      };
+      timeGrid.appendChild(chip);
+    });
+  }
+  buildTimes();
+
+  // ---------------- STEP NAV ----------------
+  function goStep(n){
+    if(n===2 && !state.service){ document.getElementById('err1').style.display='block'; return; }
+    if(n===3 && !state.dateObj){ document.getElementById('err2').style.display='block'; return; }
+    if(n===4 && !state.time){ document.getElementById('err3').style.display='block'; return; }
+    if(n===4){ fillSummary(); }
+    document.querySelectorAll('.book-step').forEach(function(s){ s.classList.remove('active'); });
+    document.querySelector('.book-step[data-step="'+n+'"]').classList.add('active');
+    document.querySelectorAll('.step-dot').forEach(function(d){
+      d.classList.toggle('active', parseInt(d.dataset.dot,10) <= n);
+    });
+    var labels = {1:'lblService',2:'lblDate',3:'lblTime',4:'lblInfo'};
+    Object.keys(labels).forEach(function(k){
+      document.getElementById(labels[k]).classList.toggle('on', parseInt(k,10)===n);
+    });
+    document.querySelector('.book-wrap').scrollIntoView({behavior:'smooth', block:'start'});
+  }
+
+  function fillSummary(){
+    document.getElementById('sumService').textContent = state.service.name;
+    document.getElementById('sumDate').textContent = state.dateLabel;
+    document.getElementById('sumTime').textContent = state.time;
+    document.getElementById('sumPrice').textContent = '$'+state.service.price;
+  }
+
+  function submitBooking(){
+    var name = document.getElementById('fName').value.trim();
+    var phone = document.getElementById('fPhone').value.trim();
+    if(!name || !phone){ document.getElementById('err4').style.display='block'; return; }
+    document.getElementById('err4').style.display='none';
+
+    var note = document.getElementById('fNote').value.trim();
+    var msg = 'Hi! I\'d like to book: '+state.service.name+' on '+state.dateLabel+' at '+state.time+'. Name: '+name+', Phone: '+phone + (note ? ('. Note: '+note) : '') + ' (booked via website)';
+
+    document.getElementById('doneName').textContent = name.split(' ')[0];
+    document.getElementById('doneService').textContent = state.service.name;
+    document.getElementById('doneWhen').textContent = state.dateLabel+' &middot; '+state.time;
+    document.getElementById('donePrice').textContent = '$'+state.service.price;
+    document.getElementById('doneTextBtn').href = 'sms:+14177715135?body='+encodeURIComponent(msg);
+
+    document.querySelectorAll('.book-step').forEach(function(s){ s.classList.remove('active'); });
+    document.querySelector('.book-step[data-step="5"]').classList.add('active');
+    document.querySelector('.book-wrap').scrollIntoView({behavior:'smooth', block:'start'});
+  }
+
+  function resetBooking(){
+    state = { service:null, dateObj:null, dateLabel:null, time:null };
+    document.querySelectorAll('.svc-card').forEach(function(c){ c.classList.remove('selected'); });
+    document.querySelectorAll('.opt-row').forEach(function(r){ r.classList.remove('picked'); });
+    document.querySelectorAll('.day-chip').forEach(function(c){ c.classList.remove('picked'); });
+    document.getElementById('fName').value='';
+    document.getElementById('fPhone').value='';
+    document.getElementById('fNote').value='';
+    buildTimes();
+    goStep(1);
+  }
+
+  // ---------------- OPEN/CLOSED PILL ----------------
+  (function openState(){
+    var now = new Date();
+    var day = now.getDay();
+    var hour = now.getHours() + now.getMinutes()/60;
+    var open = (day>=2 && day<=6) && hour>=10 && hour<18;
+    var pill = document.getElementById('openPill');
+    if(open){
+      pill.textContent = 'Open Now';
+    } else {
+      pill.textContent = 'Closed Now';
+      pill.style.color = '#f2a1a1';
+      pill.style.background = 'rgba(200,30,44,.15)';
+      pill.style.borderColor = 'rgba(200,30,44,.35)';
+    }
+  })();
+
+  // ---------------- REVEAL ON SCROLL ----------------
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); } });
+  }, {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+</script>
+</body>
+</html>
